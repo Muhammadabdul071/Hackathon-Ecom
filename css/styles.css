@@ -1,0 +1,10 @@
+body {
+  background: #f8f9fa;
+}
+.card-img-top {
+  height: 180px;
+  object-fit: contain;
+}
+.product-card {
+  min-height: 360px;
+}

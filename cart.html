@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mini Store — Cart</title>
+
+  <!-- ✅ Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-900">
+
+  <!-- ✅ Header -->
+    <!-- Header -->
+  <header class="bg-[#18181b]/80 backdrop-blur-md shadow-sm sticky top-0 z-50 border-b border-gray-800">
+    <nav class="container mx-auto flex items-center justify-between py-4 px-4 md:px-8">
+      <h1 class="text-3xl font-extrabold text-indigo-500 tracking-tight"><a href="index.html">🛍️ MiniStore</a></h1>
+      <ul class="flex gap-8 text-lg font-medium items-center">
+        <li><a href="index.html" class="hover:text-indigo-400 transition">Home</a></li>
+        <li><a href="checkout.html" class="hover:text-indigo-400 transition">Checkout</a></li>
+        <li class="relative">
+          <a href="cart.html" class="hover:text-indigo-400 transition flex items-center gap-1">
+            🛒 Cart
+            <span id="cart-count" class="absolute -top-3 -right-4 bg-indigo-500 text-white text-xs font-semibold px-2 py-0.5 rounded-full hidden shadow-md">0</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ✅ Main Content -->
+  <main class="container mx-auto my-10 px-4">
+    <h2 class="text-3xl font-bold text-gray-800 mb-6 text-center">Your Cart</h2>
+
+    <!-- ✅ Cart List -->
+    <div id="cart-list" class="bg-white shadow-sm rounded-xl p-6 mb-6 space-y-4">
+      <p class="text-gray-500 text-center" id="empty-msg">Your cart is currently empty.</p>
+    </div>
+
+    <!-- ✅ Total & Checkout -->
+    <div class="flex flex-col md:flex-row justify-between items-center bg-white shadow-sm rounded-xl p-6">
+      <h4 class="text-xl font-semibold text-gray-800">
+        Total: $<span id="cart-total" class="text-indigo-600 font-bold">0.00</span>
+      </h4>
+      <a 
+        id="checkout-btn"
+        href="checkout.html"
+        class="mt-4 md:mt-0 bg-indigo-600 text-white px-6 py-2 rounded-lg font-medium hover:bg-indigo-700 transition"
+      >
+        Proceed to Checkout
+      </a>
+    </div>
+  </main>
+
+  <!-- ✅ Footer -->
+  <footer class="bg-white border-t mt-12 py-6 text-center text-gray-500 text-sm">
+    © 2025 MiniStore — All rights reserved.
+  </footer>
+
+  <!-- ✅ Scripts -->
+  <script src="js/cart.js"></script>
+  <script src="js/cart-page.js"></script>
+</body>
+</html>
